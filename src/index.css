@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0b519e;
+  --color-brand-light-blue: #d6f2fc;
+  --color-brand-text: #333333;
+  --color-accent-orange: #f26622;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f6f8fa;
+}
